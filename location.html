@@ -1,0 +1,149 @@
+<html lang="en">
+   
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/location.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:18 GMT -->
+<head>
+      <meta charset="UTF-8">
+      <meta name="copyright" content="&copy; 2014 Dan Shrout" />
+      <!-- Apple
+      <meta name="apple-mobile-web-app-capable" content="yes" />
+      <meta name="viewport" content="width=device-width" />
+      <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+      --> 
+      <!-- Home Screen Icon -->
+      <link rel="apple-touch-icon" href="img/home-screen.png" />
+      <!-- Android 
+      <meta name="viewport" content="initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, height=device-height, width=device-width" />
+      -->
+      <!-- favicon -->
+      <link rel="icon" sizes="192x192" href="img/icon4x.png">
+      <link rel="icon" sizes="144x144" href="img/icon3x.png">
+      <link rel="icon" sizes="96x96" href="img/icon2x.png">
+      <link rel="icon" sizes="72x72" href="img/icon1-5x.png">
+      <link rel="icon" sizes="48x48" href="img/icon1x.png">
+      <link rel="icon" sizes="36x36" href="img/icon0-75x.png">
+      <title>
+         webPIR Location
+      </title>
+      <link rel="stylesheet" href="css/styles.css">
+
+     <script>
+       var OSO = localStorage.getItem("PIR_OSO");
+       if(OSO == null){
+        document.location = 'index-2.html'
+       }
+     </script>
+   </head>
+   <body>
+      <div id="cssmenu">
+         <ul>
+            <li>
+               <a>
+               Home
+               </a>
+            </li>
+            <li class='active'>
+               <a>
+               Location
+               </a>
+            </li>
+            <li class='last'>
+               <a>
+               Commodity
+               </a>
+            </li>
+         </ul>
+      </div>
+      <br>
+      <div class = "cssdiv">
+         <h2>
+            Dealer
+         </h2>
+         <br>
+         <label for="txtDealerName">
+         Dealer Name
+         </label>
+         <input id="txtDealerName" type="text" placeholder="Dealer Name" maxlength="20" size="20">
+         <br>
+         <label for="txtDealerAddress">
+         Dealer Address
+         </label>
+         <input id="txtDealerAddress" type="text" placeholder="Dealer Address" maxlength="50" size="50">
+         </td>
+         <br>
+         <input type="radio" name="responsible" id="rdoDealerResponsible">
+         <label for="rdoDealerResponsible">
+         Responsible Party
+         </label>
+         <br>
+         <input type="radio" name="inspected" id="rdoDealerInspected">
+         <label for="rdoDealerInspected">
+         Inspected At
+         </label>
+         <br>
+         <br>
+         <br>
+         <h2>
+            Packer
+         </h2>
+         <label for="txtPackerName">
+         Packer Name
+         </label>
+         <input id="txtPackerName" type="text" placeholder="Packer Name" maxlength="20" size="20">
+         <br>
+         <label for="txtPackerAddress">
+         Packer Address
+         </label>
+         <input id="txtPackerAddress" type="text" placeholder="Packer Address" maxlength="50" size="50">
+         <br>
+         <input type="radio" name="responsible" id="rdoPackerResponsible">
+         <label for="rdoPackerResponsible">
+         Responsible Party
+         </label>
+         <br>
+         <input type="radio" name="inspected" id="rdoPackerInspected">
+         <label for="rdoPackerInspected">
+         Inspected At
+         </label>
+         <br>
+         <br>
+         <br>
+         <h2>
+            Distributor
+         </h2>
+         <label for="txtDistributorName">
+         Distributor Name
+         </label>
+         <input id="txtDistributorName" type="text" placeholder="Distributor Name" maxlength="20" size="20">
+         <br>
+         <label for="txtDistributorAddress">
+         Distributor Address
+         </label>
+         <input id="txtDistributorAddress" type="text" placeholder="Distributor Address" maxlength="50" size="50">
+         <br>
+         <input type="radio" name="responsible" id="rdoDistributorResponsible">
+         <label for="rdoDistributorResponsible">
+         Responsible Party
+         </label>
+         <br>
+         <input type="radio" name="inspected" id="rdoDistributorInspected">
+         <label for="rdoDistributorInspected">
+         Inspected At
+         </label>
+      </div>
+<div id="footer" xmlns:dc="http://purl.org/dc/elements/1.1/">
+         <p id="copyright" property="dc:rights">
+            &copy;
+            <span property="dc:dateCopyrighted">
+            2014
+            </span>
+            <span property="dc:publisher">
+            Dan Shrout
+            </span>
+         </p>
+      </div>
+      <script src="scripts/jquery-1.11.1.min.js"></script>
+      <script src="scripts/location.js"></script>
+   </body>
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/location.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:19 GMT -->
+</html>

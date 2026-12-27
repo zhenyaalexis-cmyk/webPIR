@@ -1,0 +1,174 @@
+<!doctype html>
+<html manifest="pir.appcache" lang="en">
+   
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/ by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:11 GMT -->
+<head>
+      <meta charset="UTF-8">
+      <meta name="copyright" content="&copy; 2014 Dan Shrout" />
+      <!-- Apple
+      <meta name="apple-mobile-web-app-capable" content="yes" />
+      <meta name="viewport" content="width=device-width" />
+      <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+      --> 
+      <!-- Home Screen Icon -->
+      <link rel="apple-touch-icon" href="img/home-screen.png" />
+      <!-- Android 
+      <meta name="viewport" content="initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, height=device-height, width=device-width" />
+      -->
+      <!-- favicon -->
+      <link rel="icon" sizes="192x192" href="img/icon4x.png">
+      <link rel="icon" sizes="144x144" href="img/icon3x.png">
+      <link rel="icon" sizes="96x96" href="img/icon2x.png">
+      <link rel="icon" sizes="72x72" href="img/icon1-5x.png">
+      <link rel="icon" sizes="48x48" href="img/icon1x.png">
+      <link rel="icon" sizes="36x36" href="img/icon0-75x.png">
+      <title>
+         webPIR Home
+      </title>
+      <link rel="stylesheet" href="css/jquery-ui.min.css">
+      <link rel="stylesheet" href="css/styles.css">
+      <noscript>
+         JavaScript is off. Please enable to view full site.
+      </noscript>
+
+
+   </head>
+   <body>
+      <h2 class="h_center">
+         Web
+      </h2>
+      <h1 class="h_center">
+         Package Inspection Report
+      </h1>
+      <br>
+      <div class = "cssdiv" id = "divMain" style="visibility: hidden;">
+         <table>
+            <col width="80">
+            <col width="300">
+            <tr>
+               <td>
+                  <input type="button" class="button100" disabled id="btnContinue" value="Continue"/>
+               </td>
+               <td>
+                  Continue with previous Package Inspection.
+               </td>
+            </tr>
+            <tr>
+               <td>
+                  <input type="button" class="button100" disabled id="btnClear" value="Clear"/>
+               </td>
+               <td>
+                  <input type="checkbox" disabled name="clear_location" id="chkLocation">
+                  Location page.
+                  <br>
+                  <input type="checkbox" disabled name="clear_commodity" id="chkCommodity">
+                  Commodity page.
+                  <br>
+                  <input type="checkbox" disabled name="clear_sample" id="chkSample">
+                  Sample page.
+                  <br>
+                  <input type="checkbox" disabled name="clear_results" id="chkResults">
+                  Results page.
+               </td>
+            </tr>
+            <tr>
+               <td>
+                  <input type="button" class="button100" disabled id="btnFinalize" value="Finalize"/>
+               </td>
+               <td>
+                  Close/Save current Package Inspection.
+               </td>
+            </tr>
+            <tr>
+               <td>
+                  <input type="button" class="button100" id="btnNew" value="New"/>
+               </td>
+               <td>
+                  Start a new Package Inspection.
+               </td>
+            </tr>
+         </table>
+      </div>
+      <br>
+ 
+
+<div class = "cssdiv">
+  <div style=" margin: 0; padding: 0; border-collapse: collapse; width: 100%; height: 300px; border: 1px solid black; overflow: hidden;">
+  <table style=" margin: 0; padding: 0; border-collapse: collapse; color: White; width: 100%; height: 20px; text-align: center; background-color: Blue;">
+    <colgroup>
+    <col width="13%"/>
+    <col width="12%"/>
+    <col width="33%"/>
+    <col width="33%"/>
+    <col width="9%"/>
+    
+    </colgroup>
+    <tbody>
+      <tr style="margin: 0; padding: 0; border-collapse: collapse;">
+        <th style="margin: 0; padding: 0; border-collapse: collapse;">OSO#</th>
+        <th style="margin: 0; padding: 0; border-collapse: collapse;">Date</th>
+        <th style="margin: 0; padding: 0; border-collapse: collapse;">Brand</th>
+        <th style="margin: 0; padding: 0; border-collapse: collapse;">Commodity</th>
+        <th style="margin: 0; padding: 0; border-collapse: collapse;"></th>
+      </tr>
+    </tbody>
+  </table>
+
+<div style="margin: 0; padding: 0; border-collapse: collapse; width: 100%; height: 277px; overflow: auto;">
+  <table id="tdPIR" style="margin: 0; padding: 0; border-collapse: collapse; width: 100%;">
+    <colgroup>
+    <col width="13%"/>
+    <col width="12%"/>
+    <col width="33%"/>
+    <col width="33%"/>
+    <col width="9%"/>
+     </colgroup>
+  <tbody style="margin: 0; padding: 0; border-collapse: collapse;">
+  </tbody>
+</table>
+</div>
+</div>
+<input type="button" disabled id="btnDelete" value="Delete"/>
+</div>
+<!--
+      <div id="footer" xmlns:dc="http://purl.org/dc/elements/1.1/">
+         <p id="copyright" property="dc:rights">
+            &copy;
+            <span property="dc:dateCopyrighted">
+            2014
+            </span>
+            <span property="dc:publisher">
+            Dan Shrout
+            </span>
+         </p>
+      </div>
+-->
+<div id="dlgUpdate" title="New Version Available" style="display: none;">
+         <br>
+         <table>
+            <tr>
+               <td>
+                  Downloading...
+                  </>
+               <td id = "tdFile">
+               </td>
+            </tr>
+         </table>
+      </div>
+
+<div class="selector" id="dlgAbort" title="Warning..." style="display: none;">
+         
+         <p>Internet Explorer is not 100% IEEE compliant and may cause math errors.
+	<br>
+	<p>webPIR has been tested with the latest versions of Chrome, Firefox, Safari and Edge.  
+      </div>
+
+      <script src="scripts/jquery-1.11.1.min.js"></script>
+      <script src="scripts/jquery-ui.min.js"></script>
+      <script src="scripts/jquery.ui.touch-punch.min.js"></script>
+      <script src="scripts/lz-string.min.js"></script>
+      <script src="scripts/index.js"></script>
+   </body>
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/ by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:14 GMT -->
+</html>

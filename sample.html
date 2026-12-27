@@ -1,0 +1,202 @@
+<!doctype html>
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/sample.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:21 GMT -->
+<head>
+  
+  <meta charset="UTF-8">
+      <meta charset="UTF-8">
+      <meta name="copyright" content="&copy; 2014 Dan Shrout" />
+      <!-- Apple
+      <meta name="apple-mobile-web-app-capable" content="yes" />
+      <meta name="viewport" content="width=device-width" />
+      <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+      --> 
+      <!-- Home Screen Icon -->
+      <link rel="apple-touch-icon" href="img/home-screen.png" />
+      <!-- Android 
+      <meta name="viewport" content="initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, height=device-height, width=device-width" />
+      -->
+      <!-- favicon -->
+      <link rel="icon" sizes="192x192" href="img/icon4x.png">
+      <link rel="icon" sizes="144x144" href="img/icon3x.png">
+      <link rel="icon" sizes="96x96" href="img/icon2x.png">
+      <link rel="icon" sizes="72x72" href="img/icon1-5x.png">
+      <link rel="icon" sizes="48x48" href="img/icon1x.png">
+      <link rel="icon" sizes="36x36" href="img/icon0-75x.png">
+  
+  
+  <title>
+    webPIR Sample
+  </title>
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/jquery-ui.min.css">
+  
+  <script>
+       var OSO = localStorage.getItem("PIR_OSO");
+       if(OSO == null){
+        document.location = 'index-2.html'
+       }
+     </script>
+  
+</head>
+<body>
+  
+  <div id='cssmenu'>
+    
+    <ul>
+      
+      <li>
+        <a>
+          Home
+        </a>
+      </li>
+      
+      <li>
+        <a>
+          Location
+        </a>
+      </li>
+      
+      <li>
+        <a>
+          Commodity
+        </a>
+      </li>
+      <li class='active'>
+        <a>
+          Sample
+        </a>
+      </li>
+      
+      <li class='last'>
+        <a>
+          Results
+        </a>
+      </li>
+      
+    </ul>
+    
+  </div>
+  
+  <br>
+  <div class = "cssdiv">
+    <h3>
+      Initial Tare
+    </h3>
+    <table id="initial">
+      <tr>
+        <td>
+        </td>
+        <th>
+          Labeled
+        </th>
+        <th>
+          Gross
+        </th>
+        <th>
+          Tare
+        </th>
+        
+      </tr>
+      <tr>
+        <td>
+          1
+        </td>
+        <td>
+          <input name="labeled" id="txtLabeled_1" type="number" maxlength="10" onchange="Fill()" step="any"/>
+        </td>
+        <td>
+          <input name="gross" id="txtGross_1" type="number" maxlength="10" step="any"/>
+        </td>
+        <td>
+          <input name="tare" id="txtTare_1" type="number" maxlength="10" step="any"/>
+        </td>
+        
+      </tr>
+      <tr>
+        <td>
+          2
+        </td>
+        <td>
+          <input name="labeled" id="txtLabeled_2" type="number" maxlength="10" step="any"/>
+        </td>
+        <td>
+          <input name="gross" id="txtGross_2" type="number" maxlength="10" step="any"/>
+        </td>
+        <td>
+          <input name="tare" id="txtTare_2" type="number" maxlength="10" step="any"/>
+        </td>
+        
+      </tr>
+    </table>
+    <input type="button" id="btnCalculate" value="Calculate Tare"/>
+    <input type="button" id="btnRandom" value="Random #"/>
+  </div>
+  <br>
+  <div class = "cssdiv">
+    <h3>
+      Sample Lot
+    </h3>
+    <table id="sample">
+      <tr>
+        <th>
+        </th>
+        <th>
+          Labeled
+        </th>
+        <th>
+          Gross
+        </th>
+        <th id = "hdTare" style="visibility: hidden;">
+          Tare
+        </th>
+      </tr>
+    </table>
+  </div>
+
+</div>
+
+      <div id="footer" xmlns:dc="http://purl.org/dc/elements/1.1/">
+         <p id="copyright" property="dc:rights">
+            &copy;
+            <span property="dc:dateCopyrighted">
+            2014
+            </span>
+            <span property="dc:publisher">
+            Dan Shrout
+            </span>
+         </p>
+      </div>
+
+  
+  <div id="dlgRandom" title="Random Number Generator" style="display: none;">
+    <p id = "pRandom">
+    </p>
+  </div>
+  
+  
+  <script src="scripts/jquery-1.11.1.min.js">
+  </script>
+  <script src="scripts/jquery-ui.min.js">
+  </script>
+  <script src="scripts/jquery.ui.touch-punch.min.js">
+  </script>
+  <script src="scripts/chance.js">
+  </script>
+  <script src="scripts/calc.js">
+  </script>
+  
+  <script src="scripts/sample.js">
+  </script>
+  
+</body>
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/sample.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:21 GMT -->
+</html>
+
+
+
+
+
+

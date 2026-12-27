@@ -1,0 +1,157 @@
+<!doctype html>  
+
+
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/results.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:22 GMT -->
+<head>
+
+<meta charset="UTF-8">
+      <meta charset="UTF-8">
+      <meta name="copyright" content="&copy; 2014 Dan Shrout" />
+      <!-- Apple
+      <meta name="apple-mobile-web-app-capable" content="yes" />
+      <meta name="viewport" content="width=device-width" />
+      <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+      -->
+      <!-- Home Screen Icon -->
+      <link rel="apple-touch-icon" href="img/home-screen.png" />
+      <!-- Android 
+      <meta name="viewport" content="initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, height=device-height, width=device-width" />
+      -->
+      <!-- favicon -->
+      <link rel="icon" sizes="192x192" href="img/icon4x.png">
+      <link rel="icon" sizes="144x144" href="img/icon3x.png">
+      <link rel="icon" sizes="96x96" href="img/icon2x.png">
+      <link rel="icon" sizes="72x72" href="img/icon1-5x.png">
+      <link rel="icon" sizes="48x48" href="img/icon1x.png">
+      <link rel="icon" sizes="36x36" href="img/icon0-75x.png">
+
+<link rel="stylesheet" href="css/jquery-ui.min.css">
+<link rel="stylesheet" href="css/styles.css">
+
+<title>webPIR Results</title>
+<script>
+       var OSO = localStorage.getItem("PIR_OSO");
+       if(OSO == null){
+        document.location = 'index-2.html'
+       }
+     </script>
+
+</head>
+<body>
+
+<div id='cssmenu'>
+
+  <ul>
+   
+    <li><a>Home</a></li>
+
+    <li><a>Location</a></li>   
+    <li><a>Commodity</a></li>
+    <li><a>Sample</a></li>
+
+    <li class='active' 'last'><a>Results</a></li>
+
+   </ul>
+
+</div>
+
+<br>
+<div class = "cssdiv">
+<div>
+  <p id = "pume"></p>
+  <p id = "pUME"></p>
+  <p id = "pstatus"></p>
+</div>
+<br>
+<div style="width: 50%; float: left;">
+  <p id = "pStdDev"></p>
+  <p id = "pSCF"></p>
+  <p id = "pSEL"></p>
+</div>
+<div style="margin-left: 50%;">
+  <p id = "pAvgE"></p>
+  <p id = "pMLA"></p>
+  <p id = "pStatus"></p>
+</div>
+<br>
+<div>
+  <p id = "pPercentError"></p>
+  <p id = "pDollar"></p>
+</div>
+</div>
+<br>
+<div class = "cssdiv">
+<div style="width: 40%; float: left;">
+  <input type="radio" name="disposition" id="rdoCorrected" disabled>
+  <label for="rdoCorrected">Corrected and Released</label>
+  <br>
+  <input type="radio" name="disposition" id="rdoDestroyed" disabled>
+  <label for="rdoDestroyed">Destroyed</label>
+  <br>
+  <input type="radio" name="disposition" id="rdoShipped" disabled>
+  <label for="rdoShipped">Shipped to Responsible</label>
+  <br>
+  <input type="radio" name="disposition" id="rdoUnknown" disabled>
+  <label for="rdoUnknown">Disposition Not Determined</label>
+</div>
+<div style="margin-left: 40%;">
+  <textarea id="txtRemarks" rows="5" cols="50" placeholder="Remarks" maxlength="172"></textarea>
+</div>
+<br>
+  <input type="checkbox" name="chkNOV" id="chkNOV" disabled>
+  <label for="chkNOV">Include NOV</label>
+</div>
+<br>
+<div class = "cssdiv">
+  <div style="width: 65%; float: left;">
+    <label for="txtOwner">Owner/Agent</label>
+    <input id="txtOwner" type="text" placeholder="Owner or Agent's Name" maxlength="30" size="40">
+    <br>  
+    <label for="txtInspector">Inspector</label>
+    <input id="txtInspector" type="text" placeholder="Inspector's Name" maxlength="30" size="40">
+    <br>
+    <label for="txtSealer">Sealer</label>
+    <input id="txtSealer" type="text" placeholder="Sealer's Name" maxlength="30" size="40">
+  </div>
+  <div style="margin-left: 65%;">
+    <label for="txtDatePicker">Date</label>
+    <input type="text" id="txtDatePicker" placeholder="01/01/2015">
+    <br>
+    <label for="txtTime">Time</label>
+    <input id="txtTime" type="text" placeholder="09:00" maxlength="10">
+    <br> 
+    <label for="txtCounty">County</label>
+    <input id="txtCounty" type="text" placeholder="County Name" maxlength="20">
+  </div>
+  <br>
+  <input type="button" id="btnPDF" value="Create Report"/>
+  <!--<input type="checkbox" name="SaveFile" id="chkFile">
+  <label for="chkFile">Save to File (Required for Internet Explorer)</label>-->
+</div>
+
+<div id="footer" xmlns:dc="http://purl.org/dc/elements/1.1/">
+         <p id="copyright" property="dc:rights">
+            &copy;
+            <span property="dc:dateCopyrighted">
+            2014
+            </span>
+            <span property="dc:publisher">
+            Dan Shrout
+            </span>
+         </p>
+      </div>
+
+<script src="scripts/jquery-1.11.1.min.js"></script>
+<script src="scripts/jquery-ui.min.js"></script>
+<script src="scripts/mav.js"></script>
+<script src="scripts/calc.js"></script>
+<script src="scripts/jspdf.min.js"></script>
+
+<script src="scripts/results.js"></script>
+<script src="scripts/report.js"></script>
+
+</body>
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/results.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:22 GMT -->
+</html>

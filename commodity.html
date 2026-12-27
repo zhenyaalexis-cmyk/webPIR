@@ -1,0 +1,1586 @@
+<!doctype html>
+
+
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/commodity.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:19 GMT -->
+<head>
+  <meta charset="UTF-8">
+      <meta name="copyright" content="&copy; 2014 Dan Shrout" />
+      <!-- Apple
+      <meta name="apple-mobile-web-app-capable" content="yes" />
+      <meta name="viewport" content="width=device-width" />
+      <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+      -->
+      <!-- Home Screen Icon -->
+      <link rel="apple-touch-icon" href="img/home-screen.png" />
+      <!-- Android 
+      <meta name="viewport" content="initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, height=device-height, width=device-width" />
+      -->
+      <!-- favicon -->
+      <link rel="icon" sizes="192x192" href="img/icon4x.png">
+      <link rel="icon" sizes="144x144" href="img/icon3x.png">
+      <link rel="icon" sizes="96x96" href="img/icon2x.png">
+      <link rel="icon" sizes="72x72" href="img/icon1-5x.png">
+      <link rel="icon" sizes="48x48" href="img/icon1x.png">
+      <link rel="icon" sizes="36x36" href="img/icon0-75x.png">
+  <title>
+    webPIR Commodity
+  </title>
+  
+  <link rel="stylesheet" href="css/jquery-ui.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+       var OSO = localStorage.getItem("PIR_OSO");
+       if(OSO == null){
+        document.location = 'index-2.html'
+       }
+     </script>
+  
+</head>
+<body>
+  <body>
+    
+    <div id='cssmenu'>
+      
+      <ul>
+        
+        <li>
+          <a>
+            Home
+          </a>
+        </li>
+        
+        <li>
+          <a>
+            Location
+          </a>
+        </li>
+        
+        <li class='active'>
+          <a>
+            Commodity
+          </a>
+        </li>
+        <li class='last'>
+          <a>
+            Sample
+          </a>
+        </li>
+        
+      </ul>
+      
+    </div>
+    
+    
+    <br>
+    
+    <div class ='cssdiv'>
+      <label for="txtContainer">
+        Container
+      </label>
+      <input id="txtContainer" type="text" placeholder="Product Container" maxlength="30" size="30"/>
+      <br>
+      
+      <label for="txtDateCode">
+        Date Code
+      </label>
+      <input id="txtDateCode" type="text" placeholder="sell by date" maxlength="30" size="30"/>
+      <br>
+      
+      <label for="txtOtherCode">
+        Other Code
+      </label>
+      
+      <input id="txtOtherCode" type="text" placeholder="Lot code, plant number, etc." maxlength="30" size="30"/>
+      <br>
+      <input type="checkbox" name="glass" id="chkGlass">
+      <label for="chkGlass">
+        Glass or Aerosol
+      </label>
+      <br>
+      <br>
+      <label for="txtBrand">
+        Brand
+      </label>
+      <input id="txtBrand" type="text" placeholder="Product Brand" maxlength="30" size="30"/>
+      <br>
+      <label for="txtCommodity">
+        Commodity
+      </label>
+      <input id="txtCommodity" type="text" placeholder="Product Description" maxlength="30" size="30"/>
+      <br>
+      <label for="txtCommodityNo">
+        Commodity Number
+      </label>
+      <input id="txtCommodityNo" type="number" placeholder="3.05" maxlength="10" step="any"/>
+      <input type="button" id="btnCom" value="Lookup"/>
+      <br>
+      <br>
+      <label for="txtLotSize">
+        Lot Size
+      </label>
+      <input id="txtLotSize" type="number" placeholder="14" maxlength="10"/>
+      <br>
+      <label for="txtPrice">
+        Price
+      </label>
+      <input id="txtPrice" type="number" placeholder="1.99" maxlength="10" step="any"/>
+      <input type="checkbox" name="per_pound" id="chkPerPound">
+      <label for="chkPerPound">
+        per Pound
+      </label>
+      <br>
+      <label for="txtMLA">
+        Moisture Loss Allowance
+      </label>
+      <input id="txtMLA" type="number" placeholder="3" maxlength="10" step="any"/>
+      %
+      <input type="button" id="btnMLA" value="Lookup"/>
+      <br>
+      <br>
+      <label for="selUOM">
+        Unit of Measure
+      </label>
+      <select name="uom" id ="selUOM">
+        <option value="1">
+          lb
+        </option>
+        <option value="2">
+          oz
+        </option>
+        <option value="3">
+          kg
+        </option>
+        <option value="4">
+          g
+        </option>
+        <option value="5">
+          fl oz
+        </option>
+        <option value="6">
+          qt
+        </option>
+        <option value="7">
+          gallon
+        </option>
+        <option value="8">
+          l
+        </option>
+        <option value="9">
+          ml
+        </option>
+        <option value="10">
+          cu in
+        </option>
+        <option value="11">
+          cu ft
+        </option>
+        <option value="12">
+          cu yd
+        </option>
+        <option value="13">
+          m
+        </option>
+        <option value="14">
+          cm
+        </option>
+        <option value="15">
+          mm
+        </option>
+        <option value="16">
+          yard
+        </option>
+        <option value="17">
+          foot
+        </option>
+        <option value="18">
+          inch
+        </option>
+        <option value="19">
+          area
+        </option>
+        <option value="20">
+          count
+        </option>
+      </select>
+      
+      <input type="button" id="btnMAV6" value="MAV/6"/>
+      <input type="button" id="btnConvert" value="Unit Converter"/>
+      <br>
+      <label for="txtDevice">
+        Device Devisions
+      </label>
+      <input id="txtDevice" type="number" placeholder=".01" maxlength="10" step="any"/>
+      <br>
+      <label for="selSpecial">
+        Special Conditions
+      </label>
+      <select name="special" id="selSpecial">
+        <option value="1">
+          None Apply
+        </option>
+        <option value="2">
+          U.S. Department of Agriculture, Meat and Poultry
+        </option>
+        <option value="3">
+          Homogeneous, Fluid when Filled(e.g., baby food or containers of lard)
+        </option>
+        <option value="4">
+          Drained Weight/Glazed Raw Seafod & Fish
+        </option>
+        <option value="5">
+          Packaged Firewood and Packages Labeled By Count 
+          < 50 Items
+        </option>
+          <option value="6">
+            Polyethylene Sheeting And Film
+          </option>
+          <option value="7">
+            Mulch and Soil Labeled by Volume
+          </option>
+          <option value="8">
+            Textiles: For packages labeled with dimensions =>
+            60 cm (24 in)
+          </option>
+          <option value="9">
+            Textiles: For packages labeled with dimensions 
+            < 60 cm (24 in)
+          </option>
+            </select>
+            
+            <br>
+            <br>
+            <input type="checkbox" name="convert" id="chkConvert">
+            <label for="chkConvert">
+              Convert Volume to Weight
+            </label>
+            <br>
+            <input id="txtConvertWeight" type="number" placeholder="3.71" maxlength="10" step="any"/>
+            <label for="txtConvertWeight">
+              lb =
+            </label>
+            <input id="txtConvertVolume" type="number" placeholder="64" maxlength="10" step="any"/>
+            <label for="txtConvertVolume">
+              fl oz
+            </label>
+            
+          </div>
+
+<div id="footer" xmlns:dc="http://purl.org/dc/elements/1.1/">
+         <p id="copyright" property="dc:rights">
+            &copy;
+            <span property="dc:dateCopyrighted">
+            2014
+            </span>
+            <span property="dc:publisher">
+            Dan Shrout
+            </span>
+         </p>
+      </div>
+
+          
+          <div id="dlgMLA" title="Generally Accepted MLA" style="display: none;">
+            <table>
+              <tr>
+                <td>
+                  1.0%
+                </td>
+                <td>
+                  Flour
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  3.0%
+                </td>
+                <td>
+                  Fresh Poultry (Whole or cut-up raw poultry with no further processing or additives and having a temperature above 26&degF.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  1.0%
+                </td>
+                <td>
+                  Fresh baked breads, buns, rolls, and muffins when tested after the end of the packing day.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  1.0%
+                </td>
+                <td>
+                  Frozen fruits and vegetables when tested seven or more days after the end of the packing day.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  3.0%
+                </td>
+                <td>
+                  Bakery products other than fresh breads, buns, rolls, and muffins when tested after the end of the packing day.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  3.0%
+                </td>
+                <td>
+                  Fresh or dried fruits and vegetables, cheese and cheese products, pasta, rice, and coffee beans when tested seven or more days after the end of the packing day.
+                </td>
+              </tr>
+            </table>
+          </div>
+          
+          
+          <div id="dlgCom" title="Commodity Number" style="display: none;">
+             <ul class="open">
+              <li id="100">
+                <a  onclick="toggle('100');">
+                  <img src="img/closed.gif" alt="" id="img_100" border="0">
+                </a>
+                1.00 - Confection, Flavorings & Seasonings
+                <ul id="ul_100" class="closed">
+                  <li id="101">
+                    1.01 - Penny Goods
+                  </li>
+                  <li id="102">
+                    1.02 - Bar Goods
+                  </li>
+                  <li id="103">
+                    1.03 - Confectionery-Type Chocolate
+                  </li>
+                  <li id="104">
+                    1.04 - Chocolate Coatings & Syrups
+                  </li>
+                  <li id="105">
+                    1.05 - Other Flavoring Agents
+                  </li>
+                  <li id="106">
+                    1.06 - Packaged Goods
+                  </li>
+                  <li id="107">
+                    1.07 - Bulk Goods
+                  </li>
+                  <li id="108">
+                    1.08 - Nutmeats & Seeds
+                  </li>
+                  <li id="109">
+                    1.09 - Sweetening Syrups & Molasses
+                  </li>
+                  <li id="110">
+                    1.10 - Flavoring Extracts, Emulsions & Other Flavorings
+                  </li>
+                  <li id="111">
+                    1.11 - Salt
+                  </li>
+                  <li id="112">
+                    1.12 - Pepper
+                  </li>
+                  <li id="113">
+                    1.13 - Sugar & Sweeteners
+                  </li>
+                  <li id="114">
+                    1.14 - Herbs, Spices & Seasoning Mixes
+                  </li>
+                  <li id="115">
+                    1.15 - Baking Powder & Yeast
+                  </li>
+                  <li id="116">
+                    1.16 - Tenderizers
+                  </li>
+                  <li id="140">
+                    1.40 - Confections & Flavorings, N.E.C.
+                  </li>
+                  <li id="150">
+                    1.50 - Confections, Flavorings & Seasonings, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="200">
+                <a  onclick="toggle('200');">
+                  <img src="img/closed.gif" alt="" id="img_200" border="0">
+                </a>
+                2.00 - Dairy-Type Products
+                <ul id="ul_200" class="closed">
+                  <li id="201">
+                    2.01 - Eggs, including Liquid, Dried, & Frozen
+                  </li>
+                  <li id="202">
+                    2.02 - Butter
+                  </li>
+                  <li id="203">
+                    2.03 - Margarine & Butter Substitutes
+                  </li>
+                  <li id="204">
+                    2.04 - Natural Cheeses Except Cottage Cheese
+                  </li>
+                  <li id="205">
+                    2.05 - Processed Cheeses & Related Products
+                  </li>
+                  <li id="206">
+                    2.06 - Cottage Cheese
+                  </li>
+                  <li id="207">
+                    2.07 - Sour Cream & Yogurts including Imitations
+                  </li>
+                  <li id="208">
+                    2.08 - Ice Creams & Ices
+                  </li>
+                  <li id="209">
+                    2.09 - Mix, Ice Cream & Ice Milk
+                  </li>
+                  <li id="210">
+                    2.10 - Bars; Popsicle, Ice Cream, Ices, Fruit
+                  </li>
+                  <li id="211">
+                    2.11 - Canned & Evaporated Milk
+                  </li>
+                  <li id="212">
+                    2.12 - Dry Milk Products & Nondairy Creams
+                  </li>
+                  <li id="213">
+                    2.13 - Milk & Cream
+                  </li>
+                  <li id="214">
+                    2.14 - Buttermilk, Chocolate & Other Milk Drinks
+                  </li>
+                  <li id="215">
+                    2.15 - Other Dairy Drinks
+                  </li>
+                  <li id="216">
+                    2.16 - Puddings, Toppings, & Instant Breakfasts
+                  </li>
+                  <li id="217">
+                    2.17 - Dips & Salads
+                  </li>
+                  <li id="240">
+                    2.40 - Dairy-Type Products, N.E.C.
+                  </li>
+                  <li id="250">
+                    2.50 - Dairy-Type Products, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="300">
+                <a  onclick="toggle('300');">
+                  <img src="img/closed.gif" alt="" id="img_300" border="0">
+                </a>
+                3.00 - Bakery Goods-Canned, Fresh, or Frozen
+                <ul id="ul_300" class="closed">
+                  <li id="301">
+                    3.01 - Breads & Bread-Type Rolls
+                  </li>
+                  <li id="302">
+                    3.02 - Breading, Croutons, Crumbs, & Dressings
+                  </li>
+                  <li id="303">
+                    3.03 - Cakes
+                  </li>
+                  <li id="304">
+                    3.04 - Pies, nonmeat
+                  </li>
+                  <li id="305">
+                    3.05 - Doughnuts
+                  </li>
+                  <li id="306">
+                    3.06 - Pastries & Cookies
+                  </li>
+                  <li id="307">
+                    3.07 - Sweet Rolls & Coffee Cakes
+                  </li>
+                  <li id="308">
+                    3.08 - Biscuits, Crackers, & Pretzels
+                  </li>
+                  <li id="309">
+                    3.09 - Other Dry Bakery Products
+                  </li>
+                  <li id="310">
+                    3.10 - Chips: Potato, Corn, etc.
+                  </li>
+                  <li id="311">
+                    3.11 - Tortillas & Allied Products
+                  </li>
+                  <li id="312">
+                    3.12 - Sandwiches
+                  </li>
+                  <li id="313">
+                    3.13 - Meat, Fish, Poultry Pies
+                  </li>
+                  <li id="340">
+                    3.40 - Bakery Goods, N.E.C.
+                  </li>
+                  <li id="350">
+                    3.50 - Bakery Goods, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="400">
+                <a  onclick="toggle('400');">
+                  <img src="img/closed.gif" alt="" id="img_400" border="0">
+                </a>
+                4.00 - Meat, Fish, Poultry
+                <ul id="ul_400" class="closed">
+                  <li id="401">
+                    4.01 - Fish & Seafood, Canned
+                  </li>
+                  <li id="402">
+                    4.02 - Fish & Seafood, Frozen
+                  </li>
+                  <li id="403">
+                    4.03 - Fish & Seafood, Fresh
+                  </li>
+                  <li id="404">
+                    4.04 - Canned Meats
+                  </li>
+                  <li id="405">
+                    4.05 - Beef, Fresh or Frozen
+                  </li>
+                  <li id="406">
+                    4.06 - Veal, Fresh or Frozen
+                  </li>
+                  <li id="407">
+                    4.07 - Pork, Fresh or Frozen
+                  </li>
+                  <li id="408">
+                    4.08 - Lamb & Mutton, Fresh or Frozen
+                  </li>
+                  <li id="409">
+                    4.09 - Processed Pork: Ham, Bacon, etc.
+                  </li>
+                  <li id="410">
+                    4.10 - Sausages, Luncheon & Other Processed Meats
+                  </li>
+                  <li id="411">
+                    4.11 - Canned Poultry
+                  </li>
+                  <li id="412">
+                    4.12 - Chicken, Fresh or Frozen
+                  </li>
+                  <li id="413">
+                    4.13 - Turkey, Fresh or Frozen
+                  </li>
+                  <li id="414">
+                    4.14 - Other Poultry & Small Game
+                  </li>
+                  <li id="440">
+                    4.40 - Meat, Fish, Poultry N.E.C.
+                  </li>
+                  <li id="450">
+                    4.50 - Meat, Seafood, Poultry, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="500">
+                <a  onclick="toggle('500');">
+                  <img src="img/closed.gif" alt="" id="img_500" border="0">
+                </a>
+                5.00 - Cooking Oils, Salad Dressings, Condiments
+                <ul id="ul_500" class="closed">
+                  <li id="501">
+                    5.01 - Soy & Teriyaki Sauces
+                  </li>
+                  <li id="502">
+                    5.02 - Olive Oil
+                  </li>
+                  <li id="503">
+                    5.03 - Peanut Oil
+                  </li>
+                  <li id="504">
+                    5.04 - Other Vegetable Oils
+                  </li>
+                  <li id="506">
+                    5.06 - Animal or Marine Oil Products
+                  </li>
+                  <li id="507">
+                    5.07 - Shortening, Cooking Oils
+                  </li>
+                  <li id="508">
+                    5.08 - Salad Dressings, Sandwich Spreads, Mayonnaise
+                  </li>
+                  <li id="509">
+                    5.09 - Meat Sauces, Hot Sauces
+                  </li>
+                  <li id="510">
+                    5.10 - Vinegars & Ciders
+                  </li>
+                  <li id="540">
+                    5.40 - Cooking Oils, Salad Dressings, Condiments N.E.C.
+                  </li>
+                  <li id="550">
+                    5.50 - Cooking Oils, Salad Dressings, Condiments, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="600">
+                <a  onclick="toggle('600');">
+                  <img src="img/closed.gif" alt="" id="img_600" border="0">
+                </a>
+                6.00 - Milling Products
+                <ul id="ul_600" class="closed">
+                  <li id="601">
+                    6.01 - Cereals, Breakfast Foods
+                  </li>
+                  <li id="602">
+                    6.02 - Brans, Wheat Germ
+                  </li>
+                  <li id="603">
+                    6.03 - Corn Meal
+                  </li>
+                  <li id="604">
+                    6.04 - Wet Corn Meal Mush
+                  </li>
+                  <li id="605">
+                    6.05 - Milled Rice & Rice By-Products
+                  </li>
+                  <li id="606">
+                    6.06 - Prepared Flour & Flour Mixes
+                  </li>
+                  <li id="607">
+                    6.07 - Grain Mill Products N.E.C.
+                  </li>
+                  <li id="608">
+                    6.08 - Macaroni & Allied Foods
+                  </li>
+                  <li id="609">
+                    6.09 - Popcorn
+                  </li>
+                  <li id="640">
+                    6.40 - Milling Products, N.E.C.
+                  </li>
+                  <li id="650">
+                    6.50 - Milling Products, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="700">
+                <a  onclick="toggle('700');">
+                  <img src="img/closed.gif" alt="" id="img_700" border="0">
+                </a>
+                7.00 - Produce
+                <ul id="ul_700" class="closed">
+                  <li id="701">
+                    7.01 - Dried & Dehydrated Fruits & Vegetables
+                  </li>
+                  <li id="702">
+                    7.02 - Canned Fruits & Vegetables, N.E.C.
+                  </li>
+                  <li id="703">
+                    7.03 - Frozen Fruits & Vegetables
+                  </li>
+                  <li id="704">
+                    7.04 - Fresh Fruits & Vegetables
+                  </li>
+                  <li id="705">
+                    7.05 - Nuts in Shells
+                  </li>
+                  <li id="706">
+                    7.06 - Mushrooms, All Forms
+                  </li>
+                  <li id="740">
+                    7.40 - Produce, N.E.C.
+                  </li>
+                  <li id="750">
+                    7.50 - Fruits & Vegetables, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="800">
+                <a  onclick="toggle('800');">
+                  <img src="img/closed.gif" alt="" id="img_800" border="0">
+                </a>
+                8.00 - Other Food Preparations
+                <ul id="ul_800" class="closed">
+                  <li id="801">
+                    8.01 - Jams, Jellies, Preserves
+                  </li>
+                  <li id="802">
+                    8.02 - Peanut Butter & Peanut Butter Mixes
+                  </li>
+                  <li id="803">
+                    8.03 - Honey & Honey Mixes
+                  </li>
+                  <li id="804">
+                    8.04 - Pickles & Other Pickle Products
+                  </li>
+                  <li id="805">
+                    8.05 - Soup Mixes
+                  </li>
+                  <li id="806">
+                    8.06 - Soups, Canned
+                  </li>
+                  <li id="807">
+                    8.07 - Soups, Frozen
+                  </li>
+                  <li id="808">
+                    8.08 - Dinners, Frozen
+                  </li>
+                  <li id="809">
+                    8.09 - Catsup & Other Tomato Based Sauces
+                  </li>
+                  <li id="810">
+                    8.10 - Baby Food, Canned (Nonmeat, Fish, Poultry)
+                  </li>
+                  <li id="811">
+                    8.11 - Other Canned Specialties
+                  </li>
+                  <li id="812">
+                    8.12 - Desserts, Ready-to-Mix
+                  </li>
+                  <li id="813">
+                    8.13 - Health Foods
+                  </li>
+                  <li id="840">
+                    8.40 - Other Food Preparations, N.E.C.
+                  </li>
+                  <li id="850">
+                    8.50 - Other Food Preparations, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="900">
+                <a  onclick="toggle('900');">
+                  <img src="img/closed.gif" alt="" id="img_900" border="0">
+                </a>
+                9.00 - Beverages
+                <ul id="ul_900" class="closed">
+                  <li id="901">
+                    9.01 - Beers, Malt Liquors, & Brewing By-Products
+                  </li>
+                  <li id="902">
+                    9.02 - Wine, Brandy & Cordials
+                  </li>
+                  <li id="903">
+                    9.03 - Other Liquors, Distilled
+                  </li>
+                  <li id="904">
+                    9.04 - Ready-to-Serve Mixed Drinks
+                  </li>
+                  <li id="905">
+                    9.05 - Soft Drinks
+                  </li>
+                  <li id="906">
+                    9.06 - Flavoring Syrups
+                  </li>
+                  <li id="907">
+                    9.07 - Beverage Bases & Concentrated Juices
+                  </li>
+                  <li id="908">
+                    9.08 - Fruit Juices, Ades; Frozen
+                  </li>
+                  <li id="909">
+                    9.09 - Fruit Juices, Ades; Canned or Bottled
+                  </li>
+                  <li id="910">
+                    9.10 - Coffee, Whole Bean & Ground
+                  </li>
+                  <li id="911">
+                    9.11 - Coffee, Concentrated & Instant
+                  </li>
+                  <li id="912">
+                    9.12 - Coffee Substitutes
+                  </li>
+                  <li id="913">
+                    9.13 - Tea, Loose Leaf & Bag
+                  </li>
+                  <li id="914">
+                    9.14 - Tea, Instant or Concentrated
+                  </li>
+                  <li id="915">
+                    9.15 - Vegetable Juices
+                  </li>
+                  <li id="916">
+                    9.16 - Water & Flavored Waters
+                  </li>
+                  <li id="917">
+                    9.17 - Chocolate or Cocoa Based, Nondairy
+                  </li>
+                  <li id="918">
+                    9.18 - Ice
+                  </li>
+                  <li id="940">
+                    9.40 - Beverages, N.E.C.
+                  </li>
+                  <li id="950">
+                    9.50 - Beverages, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1000">
+                <a  onclick="toggle('1000');">
+                  <img src="img/closed.gif" alt="" id="img_1000" border="0">
+                </a>
+                10.00 - Pharmacy Products
+                <ul id="ul_1000" class="closed">
+                  <li id="1001">
+                    10.01 - Prescription Drugs
+                  </li>
+                  <li id="1002">
+                    10.02 - Medications, N.E.C.
+                  </li>
+                  <li id="1003">
+                    10.03 - Internal Analgesics (a remedy that lessens or removes pain)
+                  </li>
+                  <li id="1004">
+                    10.04 - External Analgesics & Antiseptics
+                  </li>
+                  <li id="1005">
+                    10.05 - Cough & Cold Items
+                  </li>
+                  <li id="1006">
+                    10.06 - Laxatives
+                  </li>
+                  <li id="1007">
+                    10.07 - Vitamins & Food Supplements
+                  </li>
+                  <li id="1008">
+                    10.08 - Dentifrices, inc. Rinses & Mouthwashes
+                  </li>
+                  <li id="1009">
+                    10.09 - Shaving Preparations
+                  </li>
+                  <li id="1010">
+                    10.10 - Razor Blades & Razors (non electric)
+                  </li>
+                  <li id="1011">
+                    10.11 - Fragrances; Perfumes, Colognes, Toilet Water
+                  </li>
+                  <li id="1012">
+                    10.12 - Other Cosmetic & Toilet Preparations
+                  </li>
+                  <li id="1013">
+                    10.13 - Hair Products, inc. Shampoos
+                  </li>
+                  <li id="1014">
+                    10.14 - Body Powder & Related Products
+                  </li>
+                  <li id="1015">
+                    10.15 - Oils & Lotions
+                  </li>
+                  <li id="1016">
+                    10.16 - Tapes: Adhesive & other Medical Types
+                  </li>
+                  <li id="1017">
+                    10.17 - Bandages: Adhesive & Compresses
+                  </li>
+                  <li id="1018">
+                    10.18 - Cotton, Medical
+                  </li>
+                  <li id="1019">
+                    10.19 - Devices, Medical
+                  </li>
+                  <li id="1040">
+                    10.40 - Pharmacy Products, N.E.C.
+                  </li>
+                  <li id="1050">
+                    10.50 - Pharmacy Products, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1100">
+                <a  onclick="toggle('1100');">
+                  <img src="img/closed.gif" alt="" id="img_1100" border="0">
+                </a>
+                11.00 - Garden, Farm, & Pet Supplies
+                <ul id="ul_1100" class="closed">
+                  <li id="1101">
+                    11.01 - Charcoal
+                  </li>
+                  <li id="1102">
+                    11.02 - Hickory & Other Wood Flavoring Chips
+                  </li>
+                  <li id="1103">
+                    11.03 - Fire Starters & Matches
+                  </li>
+                  <li id="1104">
+                    11.04 - Firewood, Kindling & Manufactured Logs
+                  </li>
+                  <li id="1105">
+                    11.05 - Household Insecticides & Repellents
+                  </li>
+                  <li id="1106">
+                    11.06 - Economic Poisons, N.E.C.
+                  </li>
+                  <li id="1107">
+                    11.07 - Phosphatic & Super-phosphate Fertilizers
+                  </li>
+                  <li id="1108">
+                    11.08 - Organic Fertilizers & Mixed Fertilizers
+                  </li>
+                  <li id="1109">
+                    11.09 - Peat Moss, Mulch, Bark, & Soil Conditioners
+                  </li>
+                  <li id="1110">
+                    11.10 - Poultry Feeds
+                  </li>
+                  <li id="1111">
+                    11.11 - Livestock Feeds; inc. Salt Licks
+                  </li>
+                  <li id="1112">
+                    11.12 - Dog & Cat Foods
+                  </li>
+                  <li id="1113">
+                    11.13 - Other Prepared Animal Feeds
+                  </li>
+                  <li id="1114">
+                    11.14 - Pet & Livestock Supplies N.E.C.
+                  </li>
+                  <li id="1115">
+                    11.15 - Vegetable & Agricultural Seeds
+                  </li>
+                  <li id="1116">
+                    11.16 - Flower & Grass Seeds, Bulbs, Plants
+                  </li>
+                  <li id="1117">
+                    11.17 - Rock, Sand, & Gravel
+                  </li>
+                  <li id="1118">
+                    11.18 - Garden Tools & Related Products
+                  </li>
+                  <li id="1119">
+                    11.19 - Herbicides
+                  </li>
+                  <li id="1140">
+                    11.40 - Garden, Farm, & Pet Supplies, N.E.C.
+                  </li>
+                  <li id="1150">
+                    11.50 - Garden, Farm, & Pet Supplies, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1200">
+                <a  onclick="toggle('1200');">
+                  <img src="img/closed.gif" alt="" id="img_1200" border="0">
+                </a>
+                12.00 - Hardware & Building Materials
+                <ul id="ul_1200" class="closed">
+                  <li id="1201">
+                    12.01 - Nails, Tacks, Brads, & Rivets
+                  </li>
+                  <li id="1202">
+                    12.02 - Bolts, Nuts, Washers, & Screws
+                  </li>
+                  <li id="1203">
+                    12.03 - Furniture Hardware
+                  </li>
+                  <li id="1204">
+                    12.04 - Builders Hardware
+                  </li>
+                  <li id="1205">
+                    12.05 - Other Hardware
+                  </li>
+                  <li id="1206">
+                    12.06 - Electrical Equipment & Supplies
+                  </li>
+                  <li id="1207">
+                    12.07 - Plumbing Equipment & Supplies
+                  </li>
+                  <li id="1208">
+                    12.08 - Tile & Tile Supplies
+                  </li>
+                  <li id="1209">
+                    12.09 - Lime & Fireclay
+                  </li>
+                  <li id="1210">
+                    12.10 - Cement & Cement Color; Stucco, Plaster
+                  </li>
+                  <li id="1211">
+                    12.11 - Mortar & Concrete Mix
+                  </li>
+                  <li id="1212">
+                    12.12 - Flooring Products, except for Linoleum, Carpets, & Rugs
+                  </li>
+                  <li id="1213">
+                    12.13 - Linoleum & Similar Floor Coverings
+                  </li>
+                  <li id="1214">
+                    12.14 - Doors & Windows
+                  </li>
+                  <li id="1215">
+                    12.15 - Molding & Lumber
+                  </li>
+                  <li id="1216">
+                    12.16 - Paneling, Wallboard, & other Wall Sheeting
+                  </li>
+                  <li id="1217">
+                    12.17 - Building Paper, Felt, & Plastic Coverings
+                  </li>
+                  <li id="1218">
+                    12.18 - Composition Shingles, Rolled Roofing
+                  </li>
+                  <li id="1219">
+                    12.19 - Wood Shingles Shakes & Accessory Supplies
+                  </li>
+                  <li id="1217">
+                    12.20 - Metal Roofing Products
+                  </li>
+                  <li id="1218">
+                    12.21 - Fiberglass Roofing, Sheets & Rolls
+                  </li>
+                  <li id="1219">
+                    12.22 - Fencing, Flashings, Wire Products & Posts
+                  </li>
+                  <li id="1240">
+                    12.40 - Hardware & Building Materials, N.E.C.
+                  </li>
+                  <li id="1250">
+                    12.50 - Hardware & Building Materials, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1300">
+                <a  onclick="toggle('1300');">
+                  <img src="img/closed.gif" alt="" id="img_1300" border="0">
+                </a>
+                13.00 - Paint & Allied Products
+                <ul id="ul_1300" class="closed">
+                  <li id="1301">
+                    13.01 - Interior & Exterior Oil- Base Paints, including Tint Bases
+                  </li>
+                  <li id="1302">
+                    13.02 - Interior & Exterior Water-Base Paints, including Tint Bases
+                  </li>
+                  <li id="1303">
+                    13.03 - Lacquers
+                  </li>
+                  <li id="1304">
+                    13.04 - Varnishes & Varnish Stains
+                  </li>
+                  <li id="1305">
+                    13.05 - Wood Stains
+                  </li>
+                  <li id="1306">
+                    13.06 - Rust Preventives & Solvents
+                  </li>
+                  <li id="1307">
+                    13.07 - Wood Preservatives
+                  </li>
+                  <li id="1308">
+                    13.08 - Putty, Fillers, Caulking Compounds, & Allied Products
+                  </li>
+                  <li id="1309">
+                    13.09 - Glues, Adhesives, Sizing
+                  </li>
+                  <li id="1310">
+                    13.10 - Tapes, Adhesive, N.E.C.
+                  </li>
+                  <li id="1311">
+                    13.11 - Linseed Oil
+                  </li>
+                  <li id="1312">
+                    13.12 - Turpentine & Softwood Distillation Products
+                  </li>
+                  <li id="1313">
+                    13.13 - Other Wood & Gum Chemicals
+                  </li>
+                  <li id="1314">
+                    13.14 - Wallpaper
+                  </li>
+                  <li id="1315">
+                    13.15 - Painter&#39s Equipment & Supplies
+                  </li>
+                  <li id="1340">
+                    13.40 - Paint & Allied Products N.E.C.
+                  </li>
+                  <li id="1350">
+                    13.50 - Paint & Allied Products, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1400">
+                <a  onclick="toggle('1400');">
+                  <img src="img/closed.gif" alt="" id="img_1400" border="0">
+                </a>
+                14.00 - Maintenance Supplies
+                <ul id="ul_1400" class="closed">
+                  <li id="1401">
+                    14.01 - Bleaches & Bluing
+                  </li>
+                  <li id="1402">
+                    14.02 - Starch
+                  </li>
+                  <li id="1403">
+                    14.03 - Soap
+                  </li>
+                  <li id="1404">
+                    14.04 - Synthetic or Organic Detergent
+                  </li>
+                  <li id="1405">
+                    14.05 - Alkaline Detergent & Acid-Type Cleaners
+                  </li>
+                  <li id="1406">
+                    14.06 - Specialty Cleaning & Sanitary Products
+                  </li>
+                  <li id="1407">
+                    14.07 - Polishing & Preparation Products
+                  </li>
+                  <li id="1408">
+                    14.08 - Glycerine
+                  </li>
+                  <li id="1409">
+                    14.09 - Dyes
+                  </li>
+                  <li id="1410">
+                    14.10 - Sawdust & Shavings
+                  </li>
+                  <li id="1411">
+                    14.11 - Oil, Grease Absorbents
+                  </li>
+                  <li id="1412">
+                    14.12 - Polishing Cloths, Rags, & Chamois
+                  </li>
+                  <li id="1413">
+                    14.13 - Swimming Pool & Spa Supplies & Equipment
+                  </li>
+                  <li id="1440">
+                    14.40 - Maintenance Supplies, N.E.C.
+                  </li>
+                  <li id="1450">
+                    14.50 - Maintenance Supplies, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1500">
+                <a  onclick="toggle('1500');">
+                  <img src="img/closed.gif" alt="" id="img_1500" border="0">
+                </a>
+                15.00 - Paper & Plastic Products
+                <ul id="ul_1500" class="closed">
+                  <li id="1501">
+                    15.01 - Bags: Grocers, Variety, Paper
+                  </li>
+                  <li id="1502">
+                    15.02 - Bags: Specialty and Liners
+                  </li>
+                  <li id="1503">
+                    15.03 - Gift Wrap, Ribbon, & Wrapping Products
+                  </li>
+                  <li id="1504">
+                    15.04 - Rope, Cordage, Twine
+                  </li>
+                  <li id="1506">
+                    15.06 - Party Favors, Supplies, Novelties, Tooth- picks, & Decorations
+                  </li>
+                  <li id="1507">
+                    15.07 - Paper Linens, Wearing Apparel, Table Cloths, Wash Cloths & Towels
+                  </li>
+                  <li id="1508">
+                    15.08 - Food Containers & Picnic Supplies
+                  </li>
+                  <li id="1509">
+                    15.09 - Sanitary Napkins & Tampons
+                  </li>
+                  <li id="1510">
+                    15.10 - Paper Napkins, Tissue Products, & Towels
+                  </li>
+                  <li id="1511">
+                    15.11 - Foil & Plastic Wrap
+                  </li>
+                  <li id="1512">
+                    15.12 - Oiled, Waxed, & Wax Laminated Paper
+                  </li>
+                  <li id="1513">
+                    15.13 - School & Office Supplies, Stationary, Envelopes, & Related Products
+                  </li>
+                  <li id="1514">
+                    15.14 - Photographic Paper & Film
+                  </li>
+                  <li id="1515">
+                    15.15 - Artist&#39s Materials & Supplies
+                  </li>
+                  <li id="1540">
+                    15.40 - Paper & Plastic Products N.E.C.
+                  </li>
+                  <li id="1550">
+                    15.50 - Paper & Plastic Products, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1600">
+                <a  onclick="toggle('1600');">
+                  <img src="img/closed.gif" alt="" id="img_1600" border="0">
+                </a>
+                16.00 - Textile Products
+                <ul id="ul_1600" class="closed">
+                  <li id="1601">
+                    16.01 - Bedspreads, Blankets, Bed Sets, etc.
+                  </li>
+                  <li id="1602">
+                    16.02 - Sheets & Pillow Cases
+                  </li>
+                  <li id="1603">
+                    16.03 - Towels & Wash Cloths
+                  </li>
+                  <li id="1604">
+                    16.04 - Table Covers & Linens
+                  </li>
+                  <li id="1605">
+                    16.05 - Curtains & Draperies
+                  </li>
+                  <li id="1606">
+                    16.06 - Carpets & Drapes
+                  </li>
+                  <li id="1607">
+                    16.07 - Carpet & Rug Padding
+                  </li>
+                  <li id="1608">
+                    16.08 - Wearing Apparel
+                  </li>
+                  <li id="1609">
+                    16.09 - Yardage Goods; Bolt, Roll or Package
+                  </li>
+                  <li id="1610">
+                    16.10 - Thread & Yarn; Sewing Embroidering, Knitting, Crocheting, etc.
+                  </li>
+                  <li id="1611">
+                    16.11 - Needles, Fasteners, Pins, & Similar Products
+                  </li>
+                  <li id="1612">
+                    16.12 - Buttons & Button Parts, (except for precious metals)
+                  </li>
+                  <li id="1613">
+                    16.13 - Zippers, Velcro & Slide Fasteners
+                  </li>
+                  <li id="1614">
+                    16.14 - Agriculture Bag Sewing Threads, Twines, Yarns
+                  </li>
+                  <li id="1615">
+                    16.15 - Upholstery Supplies
+                  </li>
+                  <li id="1616">
+                    16.16 - Sleeping Bags & Mattresses
+                  </li>
+                  <li id="1617">
+                    16.17 - Tents & Tarps
+                  </li>
+                  <li id="1640">
+                    16.40 - Textile Products, N.E.C.
+                  </li>
+                  <li id="1650">
+                    16.50 - Textile Products, Audits
+                  </li>
+                </ul>
+              </li>
+              
+              <li id="1700">
+                <a  onclick="toggle('1700');">
+                  <img src="img/closed.gif" alt="" id="img_1700" border="0">
+                </a>
+                17.00 - Miscellaneous
+                <ul id="ul_1700" class="closed">
+                  <li id="1701">
+                    17.01 - Cigarettes
+                  </li>
+                  <li id="1702">
+                    17.02 - Cigars
+                  </li>
+                  <li id="1703">
+                    17.03 - Tobacco: Chewing, Smoking, & Snuff
+                  </li>
+                  <li id="1704">
+                    17.04 - Other Smoking Supplies & Equipment
+                  </li>
+                  <li id="1705">
+                    17.05 - Fishing Equipment, Tackle, & Supplies
+                  </li>
+                  <li id="1706">
+                    17.06 - Firearms, Hunting Equipment & Supplies
+                  </li>
+                  <li id="1707">
+                    17.07 - Other Sporting & Athletic Goods 
+                  </li>
+                  <li id="1708">
+                    17.08 - Explosives, Fireworks, & Supplies
+                  </li>
+                  <li id="1709">
+                    17.09 - Toys & Children&#39s Items
+                  </li>
+                  <li id="1710">
+                    17.10 - Hobby or Handicraft Equipment & Supplies
+                  </li>
+                  <li id="1711">
+                    17.11 - Soldering Equipment & Supplies
+                  </li>
+                  <li id="1712">
+                    17.12 - Welding Equipment & Supplies
+                  </li>
+                  <li id="1713">
+                    17.13 - Tools, Shop Equipment & Supplies
+                  </li>
+                  <li id="1714">
+                    17.14 - Extinguishers, Safety Products & Supplies
+                  </li>
+                  <li id="1715">
+                    17.15 - Chemicals, General N.E.C.
+                  </li>
+                  <li id="1716">
+                    17.16 - Pressurized Gasses
+                  </li>
+                  <li id="1717">
+                    17.17 - Motor Oil & Automatic Transmission Fluids
+                  </li>
+                  <li id="1718">
+                    17.18 - Lubricating Oils N.E.C.
+                  </li>
+                  <li id="1719">
+                    17.19 - Lubricating Greases
+                  </li>
+                  <li id="1720">
+                    17.20 - Brake Fluid
+                  </li>
+                  <li id="1721">
+                    17.21 - Antifreeze, Coolant
+                  </li>
+                  <li id="1722">
+                    17.22 - Automotive Window Cleaners
+                  </li>
+                  <li id="1723">
+                    17.23 - Transportation Equipment & Hardware
+                  </li>
+                  <li id="1724">
+                    17.24 - Automotive Products, N.E.C.
+                  </li>
+                  <li id="1740">
+                    17.40 - Miscellaneous, N.E.C.
+                  </li>
+                  <li id="1750">
+                    17.50 - Miscellaneous, Audits
+                  </li>
+                </ul>
+              </li>
+              
+            </ul>
+            
+            
+          </div>
+          
+          
+          <div id="dlgLot" title="Please Enter a Valid Lot Size" style="display: none;">
+            <input class="text ui-widget-content ui-corner-all" id="txtLS" name="txtLS" type="number" maxlength="10"/>
+          </div>
+          
+          <div id="dlgMAV6" title="MAV/6" style="display: none;">
+            Labeled Quantity: 
+            <input class="text ui-widget-content ui-corner-all" id="txtWeight" name="txtWeight" type="number" maxlength="10" step="any"/>
+            <p id = "pMAV"></p>
+            <p id = "pMAV6"></p>
+          </div>
+          
+          <div id="dlgConvert" title="Unit Converter" style="display: none;">
+            <table>
+              <tr>
+                <th colspan="3">
+                  Weight
+                </th>
+              </tr>
+              <tr>
+                <td>
+                  From
+                </td>
+                <td>
+                  <input class="text ui-widget-content ui-corner-all" id="txtUnitWeight" name="txtUnitWeight" type="number" maxlength="10" step="any"/>
+                </td>
+                <td>
+                  <select id = "selWeightFrom">
+                    <option>
+                      oz
+                    </option>
+                    <option>
+                      lb
+                    </option>
+                    <option>
+                      g
+                    </option>
+                    <option>
+                      kg
+                    </option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  To
+                </td>
+                <td id="tdConvertWeight">
+                </td>
+                <td>
+                  <select id = "selWeightTo">
+                    <option>
+                      oz
+                    </option>
+                    <option>
+                      lb
+                    </option>
+                  </option>
+                  <option>
+                    g
+                  </option>
+                  <option>
+                    kg
+                  </option>
+                </select>
+            </td>
+          </tr>
+        </table>
+      <br>
+      <table>
+        <tr>
+          <th colspan="3">
+            Volume
+          </th>
+        </tr>
+        <tr>
+          <td>
+            From
+          </td>
+          <td>
+            <input class="text ui-widget-content ui-corner-all" id="txtUnitVolume" name="txtUnitVolume" type="number" maxlength="10" step="any"/>
+          </td>
+          <td>
+            <select id = "selVolumeFrom">
+              <option>
+                fl oz
+              </option>
+              <option>
+                qt
+              </option>
+              <option>
+                gal
+              </option>
+              <option>
+                ml
+              </option>
+              <option>
+                l
+              </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            To
+          </td>
+          <td id="tdConvertVolume">
+          </td>
+          <td>
+            <select id = "selVolumeTo">
+              <option>
+                fl oz
+              </option>
+              <option>
+                qt
+              </option>
+              <option>
+                gal
+              </option>
+              <option>
+                ml
+              </option>
+              <option>
+                l
+              </option>
+            </select>
+          </td>
+        </tr>
+      </table>
+      <br>
+      <table>
+        <tr>
+          <th colspan="3">
+            Length
+          </th>
+        </tr>
+        <tr>
+          <td>
+            From
+          </td>
+          <td>
+            <input class="text ui-widget-content ui-corner-all" id="txtUnitLength" name="txtUnitLength" type="number" maxlength="10" step="any"/>
+          </td>
+          <td>
+            <select id = "selLengthFrom">
+              <option>
+                in
+              </option>
+              <option>
+                ft
+              </option>
+              <option>
+                yd
+              </option>
+              <option>
+                mm
+              </option>
+              <option>
+                cm
+              </option>
+              <option>
+                m
+              </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            To
+          </td>
+          <td id="tdConvertLength">
+          </td>
+          <td>
+            <select id = "selLengthTo">
+              <option>
+                in
+              </option>
+              <option>
+                ft
+              </option>
+              <option>
+                yd
+              </option>
+              <option>
+                mm
+              </option>
+              <option>
+                cm
+              </option>
+              <option>
+                m
+              </option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </div>
+    
+    
+    <script src="scripts/jquery-1.11.1.min.js">
+    </script>
+    <script src="scripts/jquery-ui.min.js">
+    </script>
+    <script src="scripts/jquery.ui.touch-punch.min.js">
+    </script>
+    <script src="scripts/mav.js">
+    </script>
+    
+    <script src="scripts/commodity.js">
+    </script>
+    
+  </body>
+
+<!-- Mirrored from https://cacasa.org/wmrdb/qc/pir/commodity.html by HTTrack Website Copier/3.x [XR&CO], Sun, 27 Dec 2026 18:06:20 GMT -->
+</html>
